@@ -1,3 +1,2 @@
-![Cadence produced by Mobility Inc.  ](https://github.com/deco3500-mobility/cadence/blob/master/frontend/public/logo.png)
-
+[Cadence](https://deco3500-cadence.web.app/home) Powered by Mobility
 <img src="https://github.com/deco3500-mobility/cadence/blob/master/frontend/public/logo.png" height="40">
