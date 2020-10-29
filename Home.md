@@ -11,3 +11,4 @@ Whilst on the explore page you can connect with as many people as you want to. O
 
 On the [Profiles Page](https://deco3500-cadence.web.app/profile), you will be able to see your bio, skills and experiences. On this page you will also see your past collaborations. 
 
+On the [About Page](https://deco3500-cadence.web.app/about) you will be able to learn more about the website, through the use of information sheets and brocheures. 
