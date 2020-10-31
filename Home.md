@@ -71,6 +71,18 @@ Whilst on the Explore page, you can connect with as many users as you want to. Y
 
 On your [Profile page](https://deco3500-cadence.web.app/profile), you can view your bio, skills and experiences. On this page you will also see your past collaborations. 
 
+# Materials
+
+## Promotional
+
+- [Poster](https://www.canva.com/design/DAEMBloeVyw/OnVFUB8ca1JDlBuCv1Uj5Q/view?utm_content=DAEMBloeVyw&utm_campaign=designshare&utm_medium=link&utm_source=homepage_design_menu&fbclid=IwAR3_EmjDwod2meQRNlFci95wYqs9yk1NJieP-gagTUwReax-J9lE6VW8W7g)
+
+- [Brochure](https://www.canva.com/design/DAEMCUlYrnA/WJHziKiL11qQAJd_5rCIeQ/view?utm_content=DAEMCUlYrnA&utm_campaign=designshare&utm_medium=link&utm_source=homepage_design_menu&fbclid=IwAR2eGDIM7wvZ4Svg-OUXoLJigGFYhqqmR6Q2tFMJgLZbmcShVgt7wDYqRHY#2#)
+
+## Other 
+
+- [Trello](https://trello.com/invite/b/eEypdrgX/5aa50166d1f0fd3fe78b5cfa634772e1/cadence)
+
 # References
 
 - Settles, B., & Dow, S. (2013). Let's Get Together: The Formation and Success of Online Creative Collaborations. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 2009–2018). New York: Association for Computing Machinery.
