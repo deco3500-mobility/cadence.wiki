@@ -15,11 +15,11 @@ Through this stage of user testing we found that the musicians that we interview
 In order to get a greater look at how the online music community works, and how collaborations are currently created; we have looked at multiple websites that enable the community. 
 
 Websites such as: 
-[FAWMS](https://fawm.org/)
-[Discord](https://discord.com/guild-discovery)
-[Twitch]( https://www.twitch.tv/)
-[SongTree](https://songtr.ee/login.php#/)
-[SoundCloud](https://soundcloud.com/discover)
+1. [FAWMS](https://fawm.org/)
+2. [Discord](https://discord.com/guild-discovery)
+3. [Twitch]( https://www.twitch.tv/)
+4. [SongTree](https://songtr.ee/login.php#/)
+5. [SoundCloud](https://soundcloud.com/discover)
 
 Even though all of these websites were completely different in how a connection is made and sustained, the reason why they all enable users to connect stays fundamentally the same. The commonalities include the users having a small bio stating what instruments the user plays, what genre of music they are interested and how experienced they are. On Discord, Soundcloud and Twitch what can also be found is what the user requires from a collaboration. In contrast on SongTree and FAWMs the user will post their reputation, but when it comes to the collaboration, a user is required to upload their sample which overwrites a previous track needing. This form of collaboration requires minimal communication. 
 
