@@ -8,7 +8,3 @@
 | User Research and testing                | 20%      |       | 30%  | 50%    |
 | Meeting minutes, public poster, misc     |          |       | 50%  | 50%    |
 |                                          |          |       |      |        |
-|                                          |          |       |      |        |
-|                                          |          |       |      |        |
-|                                          |          |       |      |        |
-|                                          |          |       |      |        |
