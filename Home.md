@@ -20,6 +20,10 @@ The match scores computed for each user are then used to create a graph-based re
 
 The system is implemented as a desktop-based web application. While a mobile version of the system could also be implemented, we identified that musicians generally engage in music-related activities and online interactions while using their personal computers. This is likely due in part to music production software being generally desktop-based (e.g. Ableton Live).
 
+# Design Process
+
+See [[Design Process]].
+
 # Prototype
 
 ## Usage
