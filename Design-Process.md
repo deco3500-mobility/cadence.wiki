@@ -46,7 +46,7 @@ We also conducted an online survey in order to collect a larger volume of qualit
 
 The survey was uploaded in a number of channels of Discord servers related to music production and creation, in Twitch streams in which users made music live, and on heavily trafficked SoundCloud discussions.
 
-[Survey results](https://forms.gle/V8MqgapCKcTsq86Y7)
+[Survey Form](https://forms.gle/V8MqgapCKcTsq86Y7)
 
 ### Website Testing
 
