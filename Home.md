@@ -1,13 +1,17 @@
-# Welcome to the Cadence wiki!
+# Prototype
 
-##  [Cadence Website](https://deco3500-cadence.web.app/home) 
+The Cadence high-fidelity prototype can be accessed [online](https://deco3500-cadence.web.app/home).
 
-To get to the website click on the link above.
+## Usage
 
-Join the website by clicking on the Join Now button and fill in your details to find your ideal partner. [Sign Up](https://deco3500-cadence.web.app/signup). 
+First, create an account by pressing the "Join Now" or "Sign Up" buttons and entering your personal information. You will then be presented with your network of potential collaborators on the [Explore page](https://deco3500-cadence.web.app/explore) page. To find more collaborators, you can click on the 'Display Second Degree Connections' button in order to display profiles for similar users that aren't currently matched with you directly. 
 
-Once you create a user. On the [Explore Page](https://deco3500-cadence.web.app/explore), you will be presented with multiple potential collaborators. You can then click on another user to gather more information about them and to collaborate with them, you simply just have to click on the 'Yes' option. When using this page, you can initially connect with people that the website recommends for you. To find more collaborators, you can click on the 'Display Second Degree Connections' button in order to find the matches of the people that aren't currently matched with you already.
+The profile page for each potential collaborator, which includes their skills, genres and music, can be accessed by clicking on their icon. On this page, you will be asked if you wish to collaborate with this user. To initiate a collaboration, press "Yes", or to dismiss the profile and return to the Explore page, press "No". 
 
-Whilst on the explore page you can connect with as many people as you want to. Once you have added users you will then be required to go to the [Collaborators Page](https://deco3500-cadence.web.app/collaborators), where you can initiate your collaborations. You can also connect with other users by clicking on the chat icon to initiate a conversation. 
+Whilst on the Explore page, you can connect with as many users as you want to. You can then view your current collaborators on the [Collaborators page](https://deco3500-cadence.web.app/collaborators). From there, you can click the message icon in the bottom right-hand corner to initiate a collaboration and begin conversing with the user. 
 
-On the [Profiles Page](https://deco3500-cadence.web.app/profile), you will be able to see your bio, skills and experiences. On this page you will also see your past collaborations. 
+On your [Profile page](https://deco3500-cadence.web.app/profile), you can view your bio, skills and experiences. On this page you will also see your past collaborations. 
+
+
+
+
