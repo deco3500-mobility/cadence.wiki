@@ -1,37 +1,45 @@
 # Domain Research
-The main article that prompted a more in-depth dive into creating an online music collaboration. The ideology of the Settles and Dow logic was greatly looked into. The research provided a valuable insight into creating ideal interactions between musical collaborators in an online atmosphere. To create a successful connection there has to be certain factors that get put in place to create a structured set of rules to find a users’ ideal match. 
-[Research Paper]( https://dl.acm.org/doi/pdf/10.1145/3148330.3148346) 
+
+A literature review was conducted for research publications which explored a variety of facets of online music collaboration and communities, including collaboration success factors, collaboration leadership, social structure, and mutual engagement. Among these publications, the work by Settles and Dow (2013) became the primary, academic basis for our project. The model, which was developed through a study of the February Album Writing Month online community, makes use of a social graph of the community in order to predict the likel members of an online music commmunity form social connections; rather than merely describing direct user-to-user relationships (i.e. “A is following B”), it also captures alternative indicators of musical-social connectivity, including post tags, messaging behaviours, community tenure, and demographic attributes.
+
 # User Testing
 
 ## Initial Phase
-Initially user interviews were tested. There were 5 people all with different musical backgrounds were selected and interviewed. The reason why people with different backgrounds were selected, was to find people with different ways off thinking to provide qualitative information. 
 
-The main topics that were tested, were questions about the user online and offline experiences. For both of these fields the questions were centring what the user’s requirements prior to having collaborative experiences. The common response was they needed to be with someone that they trusted musically, with similar musical interests and also someone within their musical skill level and also the instruments that the are being played. 
+We conducted a number of user interviews in the initial phase of the project regarding the factors that musicians believe contribute and do not contribute to the success of music collaborations. 5 people were selected to be interviewed in total, each of which had differing musical backgrounds and interests. By selecting a diversity of interview participants, we were able to gain a more varied view of the problem space, and ensure that are system accommodated the needs of a variety of users. 
 
-Through this stage of user testing we found that the musicians that we interviewed were mainly interested in offline collaboration. But through this we are able to isolate the key factors that users benefitted from not only creating a musical collaboration with others, but also sustaining a collaboration for however long is required. 
+In these interviews, we posted questions about both the online and "offline" music collaboration experiences of the participants. For both of these spaces, the questions sought to target what the participants' looked for in music collaboration experiences. Many of the participants indicated that they sought collaborations with people they believed they could trust (i.e. that were as committed to any musical ventures as they were), and had similar musical interests and musical skill levels. These results were generally consistent with what we had identified in the relevant literature. 
 
 ## Observational Research
 
 In order to get a greater look at how the online music community works, and how collaborations are currently created; we have looked at multiple websites that enable the community. 
 
-Websites such as: 
-1. [FAWM](https://fawm.org/) - February Album Writing Month
-2. [Discord](https://discord.com/guild-discovery)
-3. [Twitch]( https://www.twitch.tv/)
-4. [SongTree](https://songtr.ee/login.php#/)
-5. [SoundCloud](https://soundcloud.com/discover)
+In order to gain insight into online music collaboration, we conducted an observational analysis of a number of online music platforms. These included platforms that explicitly target music collaboration (e.g. FAWM), and other, more generalised platforms which musicians use to communicate about and discuss music creation and collaboration (e.g. Discord). The platforms analysed were:
 
-Even though all of these websites were completely different in how a connection is made and sustained, the reason why they all enable users to connect stays fundamentally the same. The commonalities include the users having a small bio stating what instruments the user plays, what genre of music they are interested and how experienced they are. On Discord, Soundcloud and Twitch what can also be found is what the user requires from a collaboration. In contrast on SongTree and FAWMs the user will post their reputation, but when it comes to the collaboration, a user is required to upload their sample which overwrites a previous track needing. This form of collaboration requires minimal communication. 
+- [February Album Writing Month (FAWM)](https://fawm.org/)
+- [Discord](https://discord.com/guild-discovery)
+- [Twitch]( https://www.twitch.tv/)
+- [SongTree](https://songtr.ee/login.php#/)
+- [SoundCloud](https://soundcloud.com/discover)
 
-## Final Testing Phase
+Although each of these websites were significantly different in how they each facilitated collaboration formation, they exhibited a number of similarities regarding representations of their users. The commonalities included that the users each had could have a small bio (or similar) stating what instruments the user plays, what genre of music they are interested and how experienced they are. On SongTree and FAWM, the user has could have a statement of their level of reputation within the community. 
 
-In order to, combine all the user research there was a [Google Form](https://forms.gle/BRZuH5QgdBgFC5XQ7). Within this form the questions were separated into 3 sections: 1. General questions about what the users’ musical experience, 2. Online Music Collaboration and 3. Offline Music Collaboration. The google form was uploaded in all multiple discord chats which encouraged online collaboration, in twitch channels which required the users to make music live and online, and on heavily trafficked SoundCloud discussions. 
+On platforms such as Discord, we observed that users would create spaces (e.g. "collab" channels) in which they could seek out potential collaborators. Users would often make posts in which they would advertise themselves (e.g. "I'm a singer who creates folk songs"), or indicate that they were looking for a specific type of musician with whom to create music (e.g. "I'm looking for a rapper..."). If another member of the community was interested in their post, they could then send a direct message to that user. Due to the message-based, IRC-style format of Discord channels, these posts would rapidly become "stale" (particularly in larger, active communities) as they were replaced by newer posts. The platform did not offer a sophisticated way in which to browse these posts, requiring the users read each of them individually or use the search functionality to seek out specific types of posts. 
+
+Conversely, platforms like SongTree and FAWM allowed users to browse posts and songs by genre and other characteristics. On SongTree, users are also able to engage in music collaborative activities directly by creating an adding an "overdub" to an existing song. As such, it is possible for users to pursue collaborations without actually communicating with their collaborations, eliminating what is a traditionally a central element of the music collaboration process. 
+
+## User Survey
+
+We also conducted a [survey](https://forms.gle/BRZuH5QgdBgFC5XQ7)in order to collect a larger volume of qualitative data regarding music collaborations, which was created and distributed using Google Forms. Within the survey, questions were divided into three sections: 
+
+1. General questions about what the users’ musical experience, 
+2. Online music Collaboration
+3. Offline ,usic Collaboration
+
+The survey was uploaded in a number of channels of Discord servers related to music production and creation, in Twitch streams in which users made music live, and on heavily trafficked SoundCloud discussions. 
 
 ## Website Testing 
 
-Regarding the Website, there have been multiple iterations that have been created. Initially the user was only able to connect with one person at a time so to not be confusing for the user. The sign-on process has also been edited; the initial version required to user to sign up by only entering an email address. Something that has proven to be critical to the website, is initiating a collaboration. There were many forms that were created to represent a potential connection. Initially to collaborate the website involved the user going through all their connections one by one, indicating snippets of the potential connection. After testing this method was tiresome as the user would have to sort through multiple users before finding an ideal match.
+Over the course of the project, we developed a series of iterations of a high-fidelity prototype, for which we conducted user testing at various stages. Initially the user was only able to connect with one person at a time so to not be confusing for the user. 
 
-# Summary 
-
-Based on User Research Mobility was able to isolate the key factors that would be required to create the most ideal collaboration: Genres, Skills/Instruments and Experience Level. Based on the website was updated to enable multiple collaborations at once. Upon logging in the user will be prompted to enter in the Musical ability. For the collaboration connection a graph visual has been created. This was done based of the threshold in which the formula that creates the matches isolates the ideal collaborators for a user.
-
+An early version of the prototype required that the user going access each of their connections one by one. Our testing revealed that this method was tiresome for the user, and could be rather overwhelming if the list of collaborators was large. This, in combination with other research, informed our shift to the final. graph-based representation. Users indicated that this alternative representation was easy to navigate, and we observed that users were able to traverse and view individual profiles without being prompted. Users also indicated that they enjoyed the visual appearance of this representation. 
