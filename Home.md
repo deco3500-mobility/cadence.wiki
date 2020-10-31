@@ -44,6 +44,8 @@ On your [Profile page](https://deco3500-cadence.web.app/profile), you can view y
 
 - [Trello](https://trello.com/invite/b/eEypdrgX/5aa50166d1f0fd3fe78b5cfa634772e1/cadence)
 
+- [Google Drive](https://drive.google.com/drive/folders/1Ecn_vwuXJxK4nufgExWBQqcW1dCWc3Qi?usp=sharing)
+
 # References
 
 - Settles, B., & Dow, S. (2013). Let's Get Together: The Formation and Success of Online Creative Collaborations. Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 2009–2018). New York: Association for Computing Machinery.
