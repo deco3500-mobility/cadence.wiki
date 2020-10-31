@@ -30,11 +30,11 @@ Conversely, platforms like SongTree and FAWM allowed users to browse posts and s
 
 ## User Survey
 
-We also conducted a [survey](https://forms.gle/BRZuH5QgdBgFC5XQ7)in order to collect a larger volume of qualitative data regarding music collaborations, which was created and distributed using Google Forms. Within the survey, questions were divided into three sections: 
+We also conducted an [online survey](https://forms.gle/BRZuH5QgdBgFC5XQ7) in order to collect a larger volume of qualitative data regarding music collaborations, which was created and distributed using Google Forms. Within the survey, questions were divided into three sections: 
 
 1. General questions about what the users’ musical experience, 
 2. Online music Collaboration
-3. Offline ,usic Collaboration
+3. Offline music Collaboration
 
 The survey was uploaded in a number of channels of Discord servers related to music production and creation, in Twitch streams in which users made music live, and on heavily trafficked SoundCloud discussions. 
 
