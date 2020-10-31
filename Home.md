@@ -24,6 +24,10 @@ The system is implemented as a desktop-based web application. While a mobile ver
 
 See [[Design Process]].
 
+# Contributions
+
+See [[Contributions]].
+
 # Prototype
 
 ## Usage
