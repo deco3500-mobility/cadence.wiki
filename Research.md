@@ -15,7 +15,7 @@ Through this stage of user testing we found that the musicians that we interview
 In order to get a greater look at how the online music community works, and how collaborations are currently created; we have looked at multiple websites that enable the community. 
 
 Websites such as: 
-1. [FAWMS](https://fawm.org/)
+1. [FAWM](https://fawm.org/) - February Album Writing Month
 2. [Discord](https://discord.com/guild-discovery)
 3. [Twitch]( https://www.twitch.tv/)
 4. [SongTree](https://songtr.ee/login.php#/)
