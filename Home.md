@@ -44,6 +44,8 @@ Although each of these websites were significantly different in how they each fa
 
 On platforms such as Discord, we observed that users would create spaces (e.g. "collab" channels) in which they could seek out potential collaborators. Users would often make posts in which they would advertise themselves (e.g. "I'm a singer who creates folk songs"), or indicate that they were looking for a specific type of musician with whom to create music (e.g. "I'm looking for a rapper..."). If another member of the community was interested in their post, they could then send a direct message to that user. Due to the message-based, IRC-style format of Discord channels, these posts would rapidly become "stale" (particularly in larger, active communities) as they were replaced by newer posts. The platform did not offer a sophisticated way in which to browse these posts, requiring the users read each of them individually or use the search functionality to seek out specific types of posts.
 
+![Example discord channel](https://lh4.googleusercontent.com/NUXFIjgjqt8K33wrsAukktxZysFG0k7Pqi8I-YLPNkQXj34z6V3R_R_aBa8cXyNaOoe7VetrqZgRkAVQidfX=w1920-h938)
+
 Conversely, platforms like SongTree and FAWM allowed users to browse posts and songs by genre and other characteristics. On SongTree, users are also able to engage in music collaborative activities directly by creating an adding an "overdub" to an existing song. As such, it is possible for users to pursue collaborations without actually communicating with their collaborations, eliminating what is a traditionally a central element of the music collaboration process.
 
 ### User Survey
@@ -55,7 +57,10 @@ We also conducted an online survey in order to collect a larger volume of qualit
 - Offline music Collaboration
 
 The survey was uploaded in a number of channels of Discord servers related to music production and creation, in Twitch streams in which users made music live, and on heavily trafficked SoundCloud discussions.
-Website Testing
+
+![Survey results](https://lh6.googleusercontent.com/feSj0WMlJaGZx2enGQvCmYTZtdm5aOIjCIv6IdFds6BiCFo42i9S_3VuXTi-bBs_13IeEVhYvEW-dVHgm9wW=w1920-h938)
+
+### Website Testing
 
 Over the course of the project, we developed a series of iterations of a high-fidelity prototype, for which we conducted user testing at various stages. Initially the user was only able to connect with one person at a time so to not be confusing for the user.
 
